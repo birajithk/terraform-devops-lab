@@ -1,0 +1,15 @@
+.terraform/
+
+terraform.tfstate
+*.tfstate
+*.tfstate.*
+
+*.tfplan
+
+terraform.tfstate.backup
+
+*.tfvars
+*.tfvars.json
+
+crash.log
+crash.*.log
