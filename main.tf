@@ -22,6 +22,7 @@ module "nsg" {
   nsg_name            = var.nsg_name
   resource_group_name = azurerm_resource_group.lab.name
   location            = azurerm_resource_group.lab.location
+  security_rules      = var.security_rules
 }
 
 resource "azurerm_subnet_network_security_group_association" "lab" {
